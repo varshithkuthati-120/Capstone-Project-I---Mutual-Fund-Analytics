@@ -1,0 +1,2 @@
+# Bonus B1: weekday 8 PM ETL schedule. Edit the Python path for your server.
+0 20 * * 1-5 /usr/bin/python3 /path/to/bluestock_mf_capstone/scripts/live_nav_fetch.py >> /path/to/bluestock_mf_capstone/data/raw/etl_cron.log 2>&1

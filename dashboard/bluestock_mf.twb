@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook source-build='2024.2' version='18.1'>
+  <preferences><preference name='ui.encoding.shelf.height' value='24'/></preferences>
+  <datasources>
+    <datasource name='Bluestock CSV' caption='Bluestock Mutual Fund Data' inline='true'>
+      <connection class='textscan' filename='data/processed/performance_metrics.csv'/>
+      <column name='Category Filter' caption='Category slicer' datatype='string' role='dimension' type='nominal'/>
+      <column name='Risk Filter' caption='Risk slicer' datatype='string' role='dimension' type='nominal'/>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Overview NAV trends'><table><view><filter column='[Category Filter]'/><filter column='[Risk Filter]'/></view></table></worksheet>
+    <worksheet name='Performance leaders'><table><view><filter column='[Category Filter]'/><filter column='[Risk Filter]'/></view></table></worksheet>
+    <worksheet name='Risk return map'><table><view><filter column='[Category Filter]'/><filter column='[Risk Filter]'/></view></table></worksheet>
+    <worksheet name='Advanced optimisation'><table><view><filter column='[Category Filter]'/><filter column='[Risk Filter]'/></view></table></worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='1 Overview'><zone name='Overview NAV trends'/></dashboard>
+    <dashboard name='2 Performance'><zone name='Performance leaders'/></dashboard>
+    <dashboard name='3 Risk'><zone name='Risk return map'/></dashboard>
+    <dashboard name='4 Advanced'><zone name='Advanced optimisation'/></dashboard>
+  </dashboards>
+</workbook>

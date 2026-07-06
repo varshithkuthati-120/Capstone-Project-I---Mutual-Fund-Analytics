@@ -1,0 +1,6 @@
+scheme_code,fund_name,asset_class,category,plan,scheme_aum_cr,risk_label
+101,Bluestock Equity Opportunities,Equity,Large & Mid Cap,Growth,12750.0,High
+102,Bluestock Balanced Advantage,Hybrid,Dynamic Asset Allocation,Growth,8420.0,Moderately High
+103,Bluestock Liquid Plus,Debt,Liquid,Growth,21400.0,Low
+104,Bluestock Small Cap Alpha,Equity,Small Cap,Growth,6350.0,Very High
+105,Bluestock Tax Saver ELSS,Equity,ELSS,Growth,5125.0,High

@@ -1,0 +1,53 @@
+{"kind":"deck","id":"pr/zw3u0n","name":"Deck"}
+{"kind":"layout","layoutId":"fef46377-289a-4d1f-b1b7-338d48eb7019","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"c39883e5-dbd1-4719-8657-f34f879deb55","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/bhczy7","slide":1,"title":"MUTUAL FUND ANALYTICS","textShapes":5}
+{"kind":"textbox","id":"sh/bm58z25k","slide":1,"text":"MUTUAL FUND ANALYTICS","textPreview":"MUTUAL FUND ANALYTICS","textChars":21,"textLines":1,"bbox":[42,42,420,28]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":1,"text":"Bluestock Mutual Fund Capstone","textPreview":"Bluestock Mutual Fund Capstone","textChars":30,"textLines":1,"bbox":[42,190,880,170]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":1,"text":"Reproducible ETL, risk analytics, dashboarding, and portfolio optimisation for five selected funds.","textPreview":"Reproducible ETL, risk analytics, dashboarding, and portfolio optimisation for five selected funds.","textChars":99,"textLines":1,"bbox":[42,390,720,82]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":1,"bbox":[880,190,300,300]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":1,"text":"5 funds\n5 years\n4 dashboard pages\n252-day annualisation","textPreview":"5 funds | 5 years | 4 dashboard pages | 252-day annualisation","textChars":55,"textLines":4,"bbox":[920,230,220,220]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":1,"text":"Bluestock MF Capstone / 1","textPreview":"Bluestock MF Capstone / 1","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"notes","id":"nt/bhczy7","slide":1,"text":""}
+{"kind":"slide","id":"sl/jylya9","slide":2,"title":"The pipeline turns raw NAV data into decision-ready evidence","textShapes":6}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":2,"text":"The pipeline turns raw NAV data into decision-ready evidence","textPreview":"The pipeline turns raw NAV data into decision-ready evidence","textChars":60,"textLines":1,"bbox":[42,40,900,110]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":2,"text":"1. Fetch or load NAV and fund master data","textPreview":"1. Fetch or load NAV and fund master data","textChars":41,"textLines":1,"bbox":[70,190,880,44]}
+{"kind":"textbox","id":"sh/4zidonyd","slide":2,"text":"2. Clean dates, reindex, and forward-fill holidays","textPreview":"2. Clean dates, reindex, and forward-fill holidays","textChars":50,"textLines":1,"bbox":[70,248,880,44]}
+{"kind":"textbox","id":"sh/f6dcbulw","slide":2,"text":"3. Load SQLite tables and processed CSVs","textPreview":"3. Load SQLite tables and processed CSVs","textChars":40,"textLines":1,"bbox":[70,306,880,44]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":2,"text":"4. Compute Sharpe, Beta, VaR, CAGR, cohorts, and recommendations","textPreview":"4. Compute Sharpe, Beta, VaR, CAGR, cohorts, and recommendations","textChars":64,"textLines":1,"bbox":[70,364,880,44]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":2,"text":"Bluestock MF Capstone / 2","textPreview":"Bluestock MF Capstone / 2","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"notes","id":"nt/jylya9","slide":2,"text":""}
+{"kind":"slide","id":"sl/nim9eq","slide":3,"title":"Risk-adjusted performance separates core funds from satellites","textShapes":3}
+{"kind":"textbox","id":"sh/xobm58z2","slide":3,"text":"Risk-adjusted performance separates core funds from satellites","textPreview":"Risk-adjusted performance separates core funds from satellites","textChars":62,"textLines":1,"bbox":[42,40,900,110]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":3,"text":"Liquid and balanced funds provide the cleanest risk-adjusted profiles; small-cap remains a growth satellite due to drawdown depth.","textPreview":"Liquid and balanced funds provide the cleanest risk-adjusted profiles; small-cap remains a growth satellite due to drawdown depth.","textChars":130,"textLines":1,"bbox":[890,218,290,220]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":3,"text":"Bluestock MF Capstone / 3","textPreview":"Bluestock MF Capstone / 3","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"chart","id":"ch/6psfil0r","slide":3,"name":"","chartType":"bar","bbox":[80,190,760,360]}
+{"kind":"notes","id":"nt/nim9eq","slide":3,"text":""}
+{"kind":"slide","id":"sl/4qtnfc","slide":4,"title":"VaR and drawdown create the risk control layer","textShapes":3}
+{"kind":"textbox","id":"sh/wval87ed","slide":4,"text":"VaR and drawdown create the risk control layer","textPreview":"VaR and drawdown create the risk control layer","textChars":46,"textLines":1,"bbox":[42,40,900,110]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":4,"text":"The dashboard should monitor both daily downside and cumulative drawdowns because they answer different risk questions.","textPreview":"The dashboard should monitor both daily downside and cumulative drawdowns because they answer different risk questions.","textChars":119,"textLines":1,"bbox":[890,218,290,220]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":4,"text":"Bluestock MF Capstone / 4","textPreview":"Bluestock MF Capstone / 4","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"chart","id":"ch/zupwb2hw","slide":4,"name":"","chartType":"bar","bbox":[80,190,760,360]}
+{"kind":"notes","id":"nt/4qtnfc","slide":4,"text":""}
+{"kind":"slide","id":"sl/veuhsd","slide":5,"title":"The dashboard is structured around four grading-ready pages","textShapes":6}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":5,"text":"The dashboard is structured around four grading-ready pages","textPreview":"The dashboard is structured around four grading-ready pages","textChars":59,"textLines":1,"bbox":[42,40,900,110]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":5,"text":"Overview: NAV trends with category and risk slicers","textPreview":"Overview: NAV trends with category and risk slicers","textChars":51,"textLines":1,"bbox":[70,190,960,44]}
+{"kind":"textbox","id":"sh/9knih4by","slide":5,"text":"Performance: CAGR, Sharpe, Beta, and AUM comparison","textPreview":"Performance: CAGR, Sharpe, Beta, and AUM comparison","textChars":51,"textLines":1,"bbox":[70,248,960,44]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":5,"text":"Risk: VaR, volatility, and drawdown watchlist","textPreview":"Risk: VaR, volatility, and drawdown watchlist","textChars":45,"textLines":1,"bbox":[70,306,960,44]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":5,"text":"Advanced: cohort returns, recommendations, and efficient frontier","textPreview":"Advanced: cohort returns, recommendations, and efficient frontier","textChars":65,"textLines":1,"bbox":[70,364,960,44]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":5,"text":"Bluestock MF Capstone / 5","textPreview":"Bluestock MF Capstone / 5","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"notes","id":"nt/veuhsd","slide":5,"text":""}
+{"kind":"slide","id":"sl/y9x31t","slide":6,"title":"Advanced analytics extends the analysis beyond descriptive reporting","textShapes":3}
+{"kind":"textbox","id":"sh/c7u54zid","slide":6,"text":"Advanced analytics extends the analysis beyond descriptive reporting","textPreview":"Advanced analytics extends the analysis beyond descriptive reporting","textChars":68,"textLines":1,"bbox":[42,40,900,110]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":6,"text":"Monte Carlo bands frame uncertainty over five years, while the efficient frontier identifies portfolios that improve expected return per unit of volatility.","textPreview":"Monte Carlo bands frame uncertainty over five years, while the efficient frontier identifies portfolios that improve expected return per ...","textChars":156,"textLines":1,"bbox":[850,210,330,230]}
+{"kind":"textbox","id":"sh/1032lszq","slide":6,"text":"Bluestock MF Capstone / 6","textPreview":"Bluestock MF Capstone / 6","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"chart","id":"ch/r2p8nqxs","slide":6,"name":"","chartType":"scatter","bbox":[80,190,700,360]}
+{"kind":"notes","id":"nt/y9x31t","slide":6,"text":""}
+{"kind":"slide","id":"sl/5lt24q","slide":7,"title":"Recommended operating model","textShapes":6}
+{"kind":"textbox","id":"sh/ed8bat47","slide":7,"text":"Recommended operating model","textPreview":"Recommended operating model","textChars":27,"textLines":1,"bbox":[42,40,900,110]}
+{"kind":"textbox","id":"sh/l0rqd4vm","slide":7,"text":"Use balanced or liquid funds as core stability anchors","textPreview":"Use balanced or liquid funds as core stability anchors","textChars":54,"textLines":1,"bbox":[70,190,960,44]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":7,"text":"Add one equity satellite only when drawdown tolerance is explicit","textPreview":"Add one equity satellite only when drawdown tolerance is explicit","textChars":65,"textLines":1,"bbox":[70,248,960,44]}
+{"kind":"textbox","id":"sh/36hcrmhk","slide":7,"text":"Refresh NAV every weekday at 8 PM through cron","textPreview":"Refresh NAV every weekday at 8 PM through cron","textChars":46,"textLines":1,"bbox":[70,306,960,44]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":7,"text":"Send weekly HTML summaries to keep risk exceptions visible","textPreview":"Send weekly HTML summaries to keep risk exceptions visible","textChars":58,"textLines":1,"bbox":[70,364,960,44]}
+{"kind":"textbox","id":"sh/lc7u54zi","slide":7,"text":"Bluestock MF Capstone / 7","textPreview":"Bluestock MF Capstone / 7","textChars":25,"textLines":1,"bbox":[1030,660,210,24]}
+{"kind":"notes","id":"nt/5lt24q","slide":7,"text":""}
